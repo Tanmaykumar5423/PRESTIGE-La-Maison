@@ -1,20 +1,35 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# PRESTIGE — La Maison d'Architecture
 
-# Run and deploy your AI Studio app
+A Parisian haute-couture inspired luxury real estate website concept built with **React**, **TypeScript**, and **Vite**, celebrating refined editorial typography and architectural presentation.
 
-This contains everything you need to run your app locally.
+## Sections & Components
 
-View your app in AI Studio: https://ai.studio/apps/drive/197IibfGP17z6XPSi7KHnhpZ3bcLp-Y2u
+- **Hero, Manifesto & Maison Info** (`components/Hero.tsx`, `components/Manifesto.tsx`, `components/MaisonInfo.tsx`)
+- **Atelier, Collections & Moodboard** (`components/Atelier.tsx`, `components/Collections.tsx`, `components/Moodboard.tsx`)
+- **Amenities & Contact** (`components/Amenities.tsx`, `components/Contact.tsx`)
+- **Navbar & Footer** (`components/Navbar.tsx`, `components/Footer.tsx`)
 
-## Run Locally
+## Getting Started
 
-**Prerequisites:**  Node.js
+### Prerequisites
 
+- Node.js (v18+ recommended)
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+### Run Locally
+
+```bash
+npm install
+npm run dev
+```
+
+### Build for Production
+
+```bash
+npm run build
+npm run preview
+```
+
+## Tech Stack
+
+- **React 19**, **TypeScript 5.8**, **Vite 6**
+- **Lucide Icons**
